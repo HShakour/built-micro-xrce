@@ -1,0 +1,8 @@
+/home/maav/Micro-XRCE-DDS-Agent/build/CMakeFiles/microxrcedds_agent.dir
+/home/maav/Micro-XRCE-DDS-Agent/build/CMakeFiles/MicroXRCEAgent.dir
+/home/maav/Micro-XRCE-DDS-Agent/build/CMakeFiles/edit_cache.dir
+/home/maav/Micro-XRCE-DDS-Agent/build/CMakeFiles/rebuild_cache.dir
+/home/maav/Micro-XRCE-DDS-Agent/build/CMakeFiles/list_install_components.dir
+/home/maav/Micro-XRCE-DDS-Agent/build/CMakeFiles/install.dir
+/home/maav/Micro-XRCE-DDS-Agent/build/CMakeFiles/install/local.dir
+/home/maav/Micro-XRCE-DDS-Agent/build/CMakeFiles/install/strip.dir

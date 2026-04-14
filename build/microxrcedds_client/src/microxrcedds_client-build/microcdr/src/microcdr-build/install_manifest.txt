@@ -1,0 +1,10 @@
+/home/maav/Micro-XRCE-DDS-Agent/build/microxrcedds_client/src/microxrcedds_client-build/temp_install/microcdr-2.0.1/lib/libmicrocdr.so.2.0.1
+/home/maav/Micro-XRCE-DDS-Agent/build/microxrcedds_client/src/microxrcedds_client-build/temp_install/microcdr-2.0.1/lib/libmicrocdr.so.2.0
+/home/maav/Micro-XRCE-DDS-Agent/build/microxrcedds_client/src/microxrcedds_client-build/temp_install/microcdr-2.0.1/lib/libmicrocdr.so
+/home/maav/Micro-XRCE-DDS-Agent/build/microxrcedds_client/src/microxrcedds_client-build/temp_install/microcdr-2.0.1/include/ucdr/visibility.h
+/home/maav/Micro-XRCE-DDS-Agent/build/microxrcedds_client/src/microxrcedds_client-build/temp_install/microcdr-2.0.1/include/ucdr/microcdr.h
+/home/maav/Micro-XRCE-DDS-Agent/build/microxrcedds_client/src/microxrcedds_client-build/temp_install/microcdr-2.0.1/include/ucdr/config.h
+/home/maav/Micro-XRCE-DDS-Agent/build/microxrcedds_client/src/microxrcedds_client-build/temp_install/microcdr-2.0.1/share/microcdr/cmake/microcdrTargets.cmake
+/home/maav/Micro-XRCE-DDS-Agent/build/microxrcedds_client/src/microxrcedds_client-build/temp_install/microcdr-2.0.1/share/microcdr/cmake/microcdrTargets-release.cmake
+/home/maav/Micro-XRCE-DDS-Agent/build/microxrcedds_client/src/microxrcedds_client-build/temp_install/microcdr-2.0.1/share/microcdr/cmake/microcdrConfig.cmake
+/home/maav/Micro-XRCE-DDS-Agent/build/microxrcedds_client/src/microxrcedds_client-build/temp_install/microcdr-2.0.1/share/microcdr/cmake/microcdrConfigVersion.cmake

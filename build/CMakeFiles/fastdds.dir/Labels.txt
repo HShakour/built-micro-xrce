@@ -1,0 +1,14 @@
+# Target labels
+ fastdds
+# Source files and their labels
+/home/maav/Micro-XRCE-DDS-Agent/build/CMakeFiles/fastdds
+/home/maav/Micro-XRCE-DDS-Agent/build/CMakeFiles/fastdds.rule
+/home/maav/Micro-XRCE-DDS-Agent/build/CMakeFiles/fastdds-complete.rule
+/home/maav/Micro-XRCE-DDS-Agent/build/fastdds/src/fastdds-stamp/fastdds-build.rule
+/home/maav/Micro-XRCE-DDS-Agent/build/fastdds/src/fastdds-stamp/fastdds-configure.rule
+/home/maav/Micro-XRCE-DDS-Agent/build/fastdds/src/fastdds-stamp/fastdds-download.rule
+/home/maav/Micro-XRCE-DDS-Agent/build/fastdds/src/fastdds-stamp/fastdds-install.rule
+/home/maav/Micro-XRCE-DDS-Agent/build/fastdds/src/fastdds-stamp/fastdds-mkdir.rule
+/home/maav/Micro-XRCE-DDS-Agent/build/fastdds/src/fastdds-stamp/fastdds-patch.rule
+/home/maav/Micro-XRCE-DDS-Agent/build/fastdds/src/fastdds-stamp/fastdds-test.rule
+/home/maav/Micro-XRCE-DDS-Agent/build/fastdds/src/fastdds-stamp/fastdds-update.rule

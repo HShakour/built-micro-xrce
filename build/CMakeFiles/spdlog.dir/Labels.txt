@@ -1,0 +1,13 @@
+# Target labels
+ spdlog
+# Source files and their labels
+/home/maav/Micro-XRCE-DDS-Agent/build/CMakeFiles/spdlog
+/home/maav/Micro-XRCE-DDS-Agent/build/CMakeFiles/spdlog.rule
+/home/maav/Micro-XRCE-DDS-Agent/build/CMakeFiles/spdlog-complete.rule
+/home/maav/Micro-XRCE-DDS-Agent/build/spdlog/src/spdlog-stamp/spdlog-build.rule
+/home/maav/Micro-XRCE-DDS-Agent/build/spdlog/src/spdlog-stamp/spdlog-configure.rule
+/home/maav/Micro-XRCE-DDS-Agent/build/spdlog/src/spdlog-stamp/spdlog-download.rule
+/home/maav/Micro-XRCE-DDS-Agent/build/spdlog/src/spdlog-stamp/spdlog-install.rule
+/home/maav/Micro-XRCE-DDS-Agent/build/spdlog/src/spdlog-stamp/spdlog-mkdir.rule
+/home/maav/Micro-XRCE-DDS-Agent/build/spdlog/src/spdlog-stamp/spdlog-patch.rule
+/home/maav/Micro-XRCE-DDS-Agent/build/spdlog/src/spdlog-stamp/spdlog-update.rule
